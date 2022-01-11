@@ -4,11 +4,11 @@ This example will be based of of [Stack Overflow](https://stackoverflow.com/)
 
 [Feature List](./feature-list)
 
-[User Stories and Acceptance Criteria]
+[User Stories and Acceptance Criteria](#)
 
-[Database Schema]
+[Database Schema]()
 
-[API Documentation]
+[API Documentation]()
 
-[Frontend Routes]
+[Frontend Routes]()
 
