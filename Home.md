@@ -1,7 +1,7 @@
 # Welcome to the Life-Overflow wiki!
 This example will be based of [Stack Overflow](https://stackoverflow.com/)
 
-[[images/life-overflow-icon-127-100.png]]
+[[images/life-overflow-icon-01.png]]
 
 Our clone of Stack Overflow. It is called Life Overflow and it is for registered users to ask questions about life and its many categories.
 
