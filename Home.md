@@ -12,7 +12,7 @@ Our clone of Stack Overflow. It is called Life Overflow and it is for registered
 List of features needed for the minimum viable product, MVP
 
 
-## [User Stories and Acceptance Criteria](#)
+## [User Stories and Acceptance Criteria](./user-stories)
 List of user stories for each feature and their respective acceptance criteria
 
 
