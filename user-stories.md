@@ -74,3 +74,34 @@
 * Answer should be removed dynamically from the page upon confirming.
 
 # Votes
+
+### Create
+* As a logged in user, I should be able to cast up/down votes on an answer
+ * so that highly rated answers show up on top.
+
+#### Acceptance Criteria:
+* The should be a number counter for both up and down votes.
+* There should be a upvote icon that increases the upvote counter.
+* There should be a downvote icon that increases the downvote counter.
+
+
+### Update
+* As a logged in user, I should be able to change my vote
+  * so that if I change my mind, I can change my vote.
+
+#### Acceptance Criteria:
+* The current vote standing should be highlighted.
+* Pressing the opposite standing icon should change the current vote standing.
+* The voting counters should change accordingly.
+* The highlighted icon should also change accordingly.
+
+### Delete
+* As a logged in user, I should be able to remove my vote
+  * so that if I change my mind, it can be removed.
+
+#### Acceptance Criteria:
+* The current vote standing should be highlighted.
+* Pressing the same icon, the vote should be removed.
+* The voting counters should change accordingly.
+* The highlighted icon should also change accordingly.
+
