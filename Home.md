@@ -16,7 +16,7 @@ List of features needed for the minimum viable product, MVP
 List of user stories for each feature and their respective acceptance criteria
 
 
-## [Database Schema]()
+## [Database Schema](./database-schema)
 Schema of the PostgresQL database
 
 
