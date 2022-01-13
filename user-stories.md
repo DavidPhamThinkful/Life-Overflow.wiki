@@ -77,7 +77,7 @@
 
 ### Create
 * As a logged in user, I should be able to cast up/down votes on an answer
- * so that highly rated answers show up on top.
+  * so that highly rated answers show up on top.
 
 #### Acceptance Criteria:
 * The should be a number counter for both up and down votes.
