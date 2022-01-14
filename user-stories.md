@@ -34,7 +34,7 @@
 
 ### DELETE
 * As a logged in user, I can delete my own questions
-   * so that I can remove my own content if I decide I'd like to
+  * so that I can remove my own content if I decide I'd like to
 
 #### Acceptance Criteria:
 * Each questions on the questions page should display a delete button ONLY IF I am the creator of that questions
