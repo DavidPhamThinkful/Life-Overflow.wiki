@@ -22,7 +22,7 @@
 |-------------|-----------|------------------------|
 | id          | integer   | not null, PK           |
 | title       | string    | not null               |
-| question    | text      | not null               |
+| description | text      | not null               |
 | userId      | integer   | not null, FK(User)     |
 | categoryId  | integer   | not null, FK(Category) |
 | createdAt   | datetime  | not null               |
@@ -32,7 +32,7 @@
 | column name | data type |  details               |
 |-------------|-----------|------------------------|
 | id          | integer   | not null, PK           |
-| answer      | text      | not null               |
+| description | text      | not null               |
 | userId      | integer   | not null, FK(User)     |
 | questionId  | integer   | not null, FK(Question) |
 | createdAt   | datetime  | not null               |
