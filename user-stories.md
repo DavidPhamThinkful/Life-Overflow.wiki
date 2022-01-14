@@ -1,6 +1,6 @@
 # Questions
 
-### Read
+### READ
 * As a guest or an user, I can see all questions asked 
    * so that I can see all recent activity on the site
 
