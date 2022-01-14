@@ -26,7 +26,7 @@ This page displays the ten most recent questions, as well as a navigation bar wi
 ## `/questions/new`
 
 
-This page displays a form with which a logged in user can craft a new question, as well as a navigation bar with login/signup or logout buttons.
+This page displays a form with which a logged in user can craft a new question, as well as a navigation bar with logout button.
 
 
  `POST /questions/new`
