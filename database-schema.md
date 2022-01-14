@@ -1,13 +1,13 @@
 *NEED DATABASE SCHEMA SCREEN SHOT*
 # Users
-| column name  | data type |  details         |
-|--------------|-----------|------------------|
-| id           | integer   | not null, PK     |
-| username     | string    | not null, unique |
-| email        | string    | not null, unique |
-| hashPassword | datetime  | not null         |
-| createdAt    | datetime  | not null         |
-| updatedAt    | datetime  | not null         |
+| column name    | data type |  details         |
+|----------------|-----------|------------------|
+| id             | integer   | not null, PK     |
+| username       | string    | not null, unique |
+| email          | string    | not null, unique |
+| hashedPassword | string    | not null         |
+| createdAt      | datetime  | not null         |
+| updatedAt      | datetime  | not null         |
 
 # Categories
 | column name | data type |  details         |
