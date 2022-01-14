@@ -1,4 +1,5 @@
-*NEED DATABASE SCHEMA SCREEN SHOT*
+[[images/dbDiagram.png]]
+
 # Users
 | column name    | data type |  details         |
 |----------------|-----------|------------------|
