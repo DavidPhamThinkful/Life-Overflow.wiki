@@ -1,16 +1,5 @@
 # Questions
 
-### READ
-* As a guest or an user, I can see all questions asked 
-   * so that I can see all recent activity on the site
-
-#### Acceptance Criteria:
-* Should load questions page (most recent)
-* Should have different filter options
-* Each question should have a link to that questions' page (and see their answers and comments and votes)
-* There should be a nav links for the categories
-
-
 ### CREATE
 * As a logged in user, I can ask a new question
   * so that I can get some meaningful response
@@ -21,6 +10,15 @@
 * If the form is submitted with invalid data, the form should re-render with error messages
 * If the form is submitted correctly, I should be redirected to the questions page
 
+### READ
+* As a guest or an user, I can see all questions asked 
+   * so that I can see all recent activity on the site
+
+#### Acceptance Criteria:
+* Should load questions page (most recent)
+* Should have different filter options
+* Each question should have a link to that questions' page (and see their answers and comments and votes)
+* There should be a nav links for the categories
 
 ### UPDATE
 * As a logged in user, I can edit my own questions
