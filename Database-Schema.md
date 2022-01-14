@@ -47,3 +47,5 @@
 | answerId    | integer   | not null, FK(Answer) |
 | createdAt   | datetime  | not null             |
 | updatedAt   | datetime  | not null             |
+
+![Diagram](http://prntscr.com/26dopry)
