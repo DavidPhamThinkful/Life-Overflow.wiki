@@ -3,7 +3,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Answers
 * A logged in user may create an answer and seeing it populate directly on the questions page without causing a refresh/redirect.
-  * `POST /api/answers`
+  * `POST /api/question/:id/answers`
 * A logged in user may edit an answer and see it change directly on the questions page without causing a refresh/redirect.
   * `PUT /api/answers/:id`
 * A logged in user may delete an answer and see it be removed directly on the questions page without causing a refresh/redirect.
