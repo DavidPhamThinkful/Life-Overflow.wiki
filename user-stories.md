@@ -43,7 +43,7 @@
 
 # Answers
 
-### Create
+### CREATE
 * As a logged in user, I should be able to answer a question
  * so that I can provide something useful to the question provider.
 
@@ -54,7 +54,7 @@
 * A submit button to submit your answer.
 * Answer should show up dynamically at the bottom of the page
 
-### Update
+### UPDATE
 * As a logged in user, I should be able to edit MY answer on a question
   * so that I can edit my answer as needed.
 
@@ -64,7 +64,7 @@
 * A submit button to submit the edited answer.
 * Edited answer should show up dynamically after submitting.
 
-### Delete
+### DELETE
 * As a logged in user, I should be able to delete My answer on a question
   * so that it no longer shows up on the question page.
 
@@ -75,7 +75,7 @@
 
 # Votes
 
-### Create
+### CREATE
 * As a logged in user, I should be able to cast up/down votes on an answer
   * so that highly rated answers show up on top.
 
@@ -85,7 +85,7 @@
 * There should be a downvote icon that increases the downvote counter.
 
 
-### Update
+### UPDATE
 * As a logged in user, I should be able to change my vote
   * so that if I change my mind, I can change my vote.
 
@@ -95,7 +95,7 @@
 * The voting counters should change accordingly.
 * The highlighted icon should also change accordingly.
 
-### Delete
+### DELETE
 * As a logged in user, I should be able to remove my vote
   * so that if I change my mind, it can be removed.
 
