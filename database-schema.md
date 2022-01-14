@@ -1,3 +1,4 @@
+* NEED DATABASE SCHEMA SCREEN SHOT *
 # Users
 | column name | data type |  details         |
 |-------------|-----------|------------------|
