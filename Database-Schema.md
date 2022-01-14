@@ -42,7 +42,7 @@
 | column name | data type |  details             |
 |-------------|-----------|----------------------|
 | id          | integer   | not null, PK         |
-| vote        | boolean   | not null             |
+| value       | boolean   | not null             |
 | userId      | integer   | not null, FK(User)   |
 | answerId    | integer   | not null, FK(Answer) |
 | createdAt   | datetime  | not null             |
