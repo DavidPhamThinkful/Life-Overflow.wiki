@@ -1,33 +1,33 @@
 [[images/dbDiagram.png]]
 
 # Users
-| column name    | data type |  details         |
-|----------------|-----------|------------------|
-| id             | integer   | not null, PK     |
-| username       | string    | not null, unique |
-| email          | string    | not null, unique |
-| hashedPassword | string    | not null         |
-| createdAt      | datetime  | not null         |
-| updatedAt      | datetime  | not null         |
+| column name    | data type      |  details         |
+|----------------|----------------|------------------|
+| id             | integer        | not null, PK     |
+| username       | string(25)     | not null, unique |
+| email          | string(255)    | not null, unique |
+| hashedPassword | binary string  | not null         |
+| createdAt      | datetime       | not null         |
+| updatedAt      | datetime       | not null         |
 
 # Categories
 | column name | data type |  details         |
 |-------------|-----------|------------------|
 | id          | integer   | not null, PK     |
-| name        | string    | not null, unique |
+| name        | string(50)| not null, unique |
 | createdAt   | datetime  | not null         |
 | updatedAt   | datetime  | not null         |
 
 # Questions
-| column name | data type |  details               |
-|-------------|-----------|------------------------|
-| id          | integer   | not null, PK           |
-| title       | string    | not null               |
-| description | text      | not null               |
-| userId      | integer   | not null, FK(User)     |
-| categoryId  | integer   | not null, FK(Category) |
-| createdAt   | datetime  | not null               |
-| updatedAt   | datetime  | not null               |
+| column name | data type   |  details               |
+|-------------|-------------|------------------------|
+| id          | integer     | not null, PK           |
+| title       | string(255) | not null               |
+| description | text        | not null               |
+| userId      | integer     | not null, FK(User)     |
+| categoryId  | integer     | not null, FK(Category) |
+| createdAt   | datetime    | not null               |
+| updatedAt   | datetime    | not null               |
 
 # Answers
 | column name | data type |  details               |
