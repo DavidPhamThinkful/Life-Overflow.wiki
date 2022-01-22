@@ -43,63 +43,63 @@
 
 ### CREATE
 * As a logged in user, I should be able to answer a question
- * so that I can provide something useful to the question provider.
+ * so that I can provide something useful to the question provider
 
 #### Acceptance Criteria:
-* It should exist within the question page.
-* There should be a button to create an answer.
-* A dynamic text area should appear after hitting the button to input your answer.
-* A submit button to submit your answer.
+* It should exist within the question page
+* There should be a button to create an answer
+* A dynamic text area should appear after hitting the button to input your answer
+* A submit button to submit your answer
 * Answer should show up dynamically at the bottom of the page
 
 ### UPDATE
 * As a logged in user, I should be able to edit MY answer on a question
-  * so that I can edit my answer as needed.
+  * so that I can edit my answer as needed
 
 #### Acceptance Criteria:
-* There should be an edit button to edit MY answer.
-* A dynamic text area should appear with the previous text prefilled.
-* A submit button to submit the edited answer.
-* Edited answer should show up dynamically after submitting.
+* There should be an edit button to edit MY answer
+* A dynamic text area should appear with the previous text prefilled
+* A submit button to submit the edited answer
+* Edited answer should show up dynamically after submitting
 
 ### DELETE
 * As a logged in user, I should be able to delete My answer on a question
-  * so that it no longer shows up on the question page.
+  * so that it no longer shows up on the question page
 
 #### Acceptance Criteria:
-* There should be a delete button to delete my answer.
-* There should be a confirmation popup to confirm deletion.
-* Answer should be removed dynamically from the page upon confirming.
+* There should be a delete button to delete my answer
+* There should be a confirmation popup to confirm deletion
+* Answer should be removed dynamically from the page upon confirming
 
 # Votes
 
 ### CREATE
 * As a logged in user, I should be able to cast up/down votes on an answer
-  * so that highly rated answers show up on top.
+  * so that highly rated answers show up on top
 
 #### Acceptance Criteria:
-* The should be a number counter for both up and down votes.
-* There should be a upvote icon that increases the upvote counter.
-* There should be a downvote icon that increases the downvote counter.
+* The should be a number counter for both up and down votes
+* There should be a upvote icon that increases the upvote counter
+* There should be a downvote icon that increases the downvote counter
 
 
 ### UPDATE
 * As a logged in user, I should be able to change my vote
-  * so that if I change my mind, I can change my vote.
+  * so that if I change my mind, I can change my vote
 
 #### Acceptance Criteria:
-* The current vote standing should be highlighted.
-* Pressing the opposite standing icon should change the current vote standing.
-* The voting counters should change accordingly.
-* The highlighted icon should also change accordingly.
+* The current vote standing should be highlighted
+* Pressing the opposite standing icon should change the current vote standing
+* The voting counters should change accordingly
+* The highlighted icon should also change accordingly
 
 ### DELETE
 * As a logged in user, I should be able to remove my vote
-  * so that if I change my mind, it can be removed.
+  * so that if I change my mind, it can be removed
 
 #### Acceptance Criteria:
-* The current vote standing should be highlighted.
-* Pressing the same icon, the vote should be removed.
-* The voting counters should change accordingly.
-* The highlighted icon should also change accordingly.
+* The current vote standing should be highlighted
+* Pressing the same icon, the vote should be removed
+* The voting counters should change accordingly
+* The highlighted icon should also change accordingly
 
