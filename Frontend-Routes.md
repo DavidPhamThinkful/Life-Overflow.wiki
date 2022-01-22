@@ -15,7 +15,7 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays cards for each category with a hyperlink to each category, which lists every question within the category, as well as a card that leads to all the questions. Every page will have a navigation bar with login/signup or logout buttons. 
+This is our splash page, which displays cards for each category with a hyperlink to each category, which lists every question within the category, as well as a card that leads to all the questions. Every page will have a navigation bar with login/signup or logout buttons. 
   * `GET /`
 
 ## `/questions` & `/categories/:id`
