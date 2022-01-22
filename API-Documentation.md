@@ -14,5 +14,5 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Votes
 * A logged in user may cast a vote, change their vote, or remove their vote on an answer and see the vote counter change directly on the questions page without causing a refresh/redirect.
-  * `PUT /api/answers/:id/vote`
+  * `PUT /api/answers/:id/votes`
 
