@@ -37,14 +37,12 @@ This page displays individual questions with associated answers and votes, as we
 
   * `GET /questions/:id`
 
-  * `POST api/questions/:id/answers/`
+  * `GET api/questions/:id/answers`
+
+  * `POST api/questions/:id/answers`
 
   * `PUT api/answers/:id`
 
   * `DELETE api/answers/:id`
 
-  * `POST api/answers/:id/votes`
-
-  * `PUT api/votes/:id`
-
-  * `DELETE api/votes/:id`
+  * `PUT api/answers/:id/votes`
