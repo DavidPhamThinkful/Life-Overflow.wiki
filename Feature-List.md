@@ -34,6 +34,3 @@
 * Discussion of two features that show off the team's technical abilities
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
-### Bonus
-  * Possibly comment on answers
-  * filter answers by different method
